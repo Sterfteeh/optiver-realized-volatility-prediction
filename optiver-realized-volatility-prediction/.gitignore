@@ -4,5 +4,10 @@
 *.parquet/
 *.csv
 *.json
+!baseline_lgb_time_gap_30s_metrics.json
+!baseline_lgb_delta_ratio_metrics.json
+!fast_best_lgb_metrics.json
+!fast_lgb_tuning_summary.csv
+!local_tuned_lgb_feature_importance.csv
 !local_tuned_lgb_metrics.json
 !local_tuned_lgb_summary.csv

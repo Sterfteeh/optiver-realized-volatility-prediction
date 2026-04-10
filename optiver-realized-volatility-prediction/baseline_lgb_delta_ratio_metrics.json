@@ -1,0 +1,28 @@
+{
+  "best_iteration": 1107,
+  "rmse": 0.0011505324132778947,
+  "rmspe": 0.29290314247515986,
+  "y_valid_mean": 0.0037901807971627735,
+  "y_pred_mean": 0.0038639195348231328,
+  "prediction_bias": 7.373873766035948e-05,
+  "train_time_range": [
+    5,
+    22384
+  ],
+  "gap_time_range": [
+    22385,
+    25680
+  ],
+  "valid_time_range": [
+    25683,
+    32767
+  ],
+  "train_shape": [
+    300251,
+    515
+  ],
+  "valid_shape": [
+    85788,
+    515
+  ]
+}
